@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Selling Point</string>
+    <string name="facebook_app_id">1256841542888324</string>
+    <string name="fb_login_protocol_scheme">fb1256841542888324</string>
+    <string name="facebook_client_token">81de1be82c54b380f458ad6619f9164b</string>
+</resources>

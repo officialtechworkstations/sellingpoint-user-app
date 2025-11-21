@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>186134385646-qggud7dp88nul8tl0l4uuuk43dk5of5b.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.186134385646-qggud7dp88nul8tl0l4uuuk43dk5of5b</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>186134385646-dascfuut1pn31fkkv0kq7fg00fv9ghs1.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAkfmJSEdPZc60T_HAar0TcRvG5I-tLlIE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>186134385646</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.sellingpoint.user</string>
+	<key>PROJECT_ID</key>
+	<string>sellingpoint-68e9e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>sellingpoint-68e9e.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:186134385646:ios:9133c4adcd5c6b8cb774ff</string>
+</dict>
+</plist>

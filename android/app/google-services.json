@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "186134385646",
+    "project_id": "sellingpoint-68e9e",
+    "storage_bucket": "sellingpoint-68e9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186134385646:android:68454302f3cd7e47b774ff",
+        "android_client_info": {
+          "package_name": "com.sellingpoint.user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "186134385646-dascfuut1pn31fkkv0kq7fg00fv9ghs1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sellingpoint.user",
+            "certificate_hash": "164cc1bb53f2dfceaf116d39f0474c5c632a6729"
+          }
+        },
+        {
+          "client_id": "186134385646-url85jhjt6g5onumf4343pvqc1o64ei3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgJDngM0Ll80S-hZRolhL-DGin__z9UOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "186134385646-url85jhjt6g5onumf4343pvqc1o64ei3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "186134385646-qggud7dp88nul8tl0l4uuuk43dk5of5b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sellingpoint.user"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

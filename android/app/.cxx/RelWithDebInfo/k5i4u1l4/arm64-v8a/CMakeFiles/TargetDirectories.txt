@@ -1,0 +1,2 @@
+/home/iftikhar/Desktop/Projects/Demandium-User-App/android/app/.cxx/RelWithDebInfo/k5i4u1l4/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/iftikhar/Desktop/Projects/Demandium-User-App/android/app/.cxx/RelWithDebInfo/k5i4u1l4/arm64-v8a/CMakeFiles/rebuild_cache.dir

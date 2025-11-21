@@ -1,0 +1,2 @@
+/Users/asif/Desktop/6am_Git/Demandium-User-App/android/app/.cxx/RelWithDebInfo/4e3m626r/x86_64/CMakeFiles/edit_cache.dir
+/Users/asif/Desktop/6am_Git/Demandium-User-App/android/app/.cxx/RelWithDebInfo/4e3m626r/x86_64/CMakeFiles/rebuild_cache.dir

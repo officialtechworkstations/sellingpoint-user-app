@@ -1,0 +1,2 @@
+/home/iftikhar/Desktop/Projects/Demandium-User-App/android/app/.cxx/Debug/3k1805f2/x86/CMakeFiles/edit_cache.dir
+/home/iftikhar/Desktop/Projects/Demandium-User-App/android/app/.cxx/Debug/3k1805f2/x86/CMakeFiles/rebuild_cache.dir
